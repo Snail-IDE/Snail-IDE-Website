@@ -1,5 +1,5 @@
 # snail-ide-website
-This is a website where you can share your [Snail IDE](snail-ide.js.org) projects with the community.<br />
+This is a website where you can share your [Snail IDE](https://snail-ide.js.org) projects with the community.<br />
 Based off of [PenguinMod/PenguinMod-Home](https://github.com/penguinmod/penguinmod-home/).<br />
 
 # building instructions
